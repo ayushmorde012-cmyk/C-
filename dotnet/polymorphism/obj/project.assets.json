@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ayush\\OneDrive\\Desktop\\dotnet\\polymorphism\\polymorphism.csproj",
+      "projectUniqueName": "C:\\Users\\ayush\\OneDrive\\Desktop\\Github\\C-\\dotnet\\polymorphism\\polymorphism.csproj",
       "projectName": "polymorphism",
-      "projectPath": "C:\\Users\\ayush\\OneDrive\\Desktop\\dotnet\\polymorphism\\polymorphism.csproj",
+      "projectPath": "C:\\Users\\ayush\\OneDrive\\Desktop\\Github\\C-\\dotnet\\polymorphism\\polymorphism.csproj",
       "packagesPath": "C:\\Users\\ayush\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ayush\\OneDrive\\Desktop\\dotnet\\polymorphism\\obj\\",
+      "outputPath": "C:\\Users\\ayush\\OneDrive\\Desktop\\Github\\C-\\dotnet\\polymorphism\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\ayush\\AppData\\Roaming\\NuGet\\NuGet.Config"

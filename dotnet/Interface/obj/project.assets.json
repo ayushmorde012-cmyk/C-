@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ayush\\OneDrive\\Desktop\\dotnet\\Interface\\Interface.csproj",
+      "projectUniqueName": "C:\\Users\\ayush\\OneDrive\\Desktop\\Github\\C-\\dotnet\\Interface\\Interface.csproj",
       "projectName": "Interface",
-      "projectPath": "C:\\Users\\ayush\\OneDrive\\Desktop\\dotnet\\Interface\\Interface.csproj",
+      "projectPath": "C:\\Users\\ayush\\OneDrive\\Desktop\\Github\\C-\\dotnet\\Interface\\Interface.csproj",
       "packagesPath": "C:\\Users\\ayush\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ayush\\OneDrive\\Desktop\\dotnet\\Interface\\obj\\",
+      "outputPath": "C:\\Users\\ayush\\OneDrive\\Desktop\\Github\\C-\\dotnet\\Interface\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\ayush\\AppData\\Roaming\\NuGet\\NuGet.Config"
