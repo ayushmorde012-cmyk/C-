@@ -1,5 +1,5 @@
 ﻿using System;
-class Program
+class Prog
 {
     static void Main()
     {
@@ -11,6 +11,7 @@ class Program
 
         Console.WriteLine("First Product: " + cat[0]);
 
+     
      
         cat[1] = new Product(202, "Mechanical Keyboard", 1500);
 

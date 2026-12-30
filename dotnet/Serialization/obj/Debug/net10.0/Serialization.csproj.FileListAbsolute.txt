@@ -1,0 +1,15 @@
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Serialization\obj\Debug\net10.0\Serialization.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Serialization\obj\Debug\net10.0\Serialization.AssemblyInfoInputs.cache
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Serialization\obj\Debug\net10.0\Serialization.AssemblyInfo.cs
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Serialization\obj\Debug\net10.0\Serialization.csproj.CoreCompileInputs.cache
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Serialization\obj\Debug\net10.0\Serialization.sourcelink.json
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Serialization\bin\Debug\net10.0\Serialization.exe
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Serialization\bin\Debug\net10.0\Serialization.deps.json
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Serialization\bin\Debug\net10.0\Serialization.runtimeconfig.json
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Serialization\bin\Debug\net10.0\Serialization.dll
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Serialization\bin\Debug\net10.0\Serialization.pdb
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Serialization\obj\Debug\net10.0\Serialization.dll
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Serialization\obj\Debug\net10.0\refint\Serialization.dll
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Serialization\obj\Debug\net10.0\Serialization.pdb
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Serialization\obj\Debug\net10.0\Serialization.genruntimeconfig.cache
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Serialization\obj\Debug\net10.0\ref\Serialization.dll
