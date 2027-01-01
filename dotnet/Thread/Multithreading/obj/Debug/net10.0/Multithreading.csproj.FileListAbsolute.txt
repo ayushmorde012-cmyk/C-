@@ -1,0 +1,15 @@
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Multithreading\obj\Debug\net10.0\Multithreading.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Multithreading\obj\Debug\net10.0\Multithreading.AssemblyInfoInputs.cache
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Multithreading\obj\Debug\net10.0\Multithreading.AssemblyInfo.cs
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Multithreading\obj\Debug\net10.0\Multithreading.csproj.CoreCompileInputs.cache
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Multithreading\obj\Debug\net10.0\Multithreading.sourcelink.json
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Multithreading\bin\Debug\net10.0\Multithreading.exe
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Multithreading\bin\Debug\net10.0\Multithreading.deps.json
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Multithreading\bin\Debug\net10.0\Multithreading.runtimeconfig.json
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Multithreading\bin\Debug\net10.0\Multithreading.dll
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Multithreading\bin\Debug\net10.0\Multithreading.pdb
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Multithreading\obj\Debug\net10.0\Multithreading.dll
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Multithreading\obj\Debug\net10.0\refint\Multithreading.dll
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Multithreading\obj\Debug\net10.0\Multithreading.pdb
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Multithreading\obj\Debug\net10.0\Multithreading.genruntimeconfig.cache
+C:\Users\ayush\OneDrive\Desktop\Github\C-\dotnet\Multithreading\obj\Debug\net10.0\ref\Multithreading.dll
